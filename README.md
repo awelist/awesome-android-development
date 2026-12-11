@@ -100,6 +100,7 @@ Tools and platforms for building, testing, and releasing Android apps.
 - [GitHub Actions](https://github.com/features/actions) — Workflow automation platform.
 - [Google Play Console](https://play.google.com/console/about/) — Platform for managing and distributing apps.
 - [Firebase App Distribution](https://firebase.google.com/products/app-distribution) — Beta testing and app distribution.
+- [App Review Checker](https://app-review-checker.com/) — Web tool that statically checks .apk and .aab builds against Google Play policy requirements before submission.
 
 ## Performance & Debugging
 
