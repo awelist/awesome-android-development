@@ -1,27 +1,27 @@
-# Awesome Android Development [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Android Development
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of tools, frameworks, libraries, and resources for Android development — covering Kotlin, Jetpack, architecture, testing, performance, and deployment.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
-- [Languages & Core Tools](#languages--core-tools)
+## Table of Contents
+
+- [Languages & Core Tools](#languages-core-tools)
 - [UI Frameworks](#ui-frameworks)
-- [Architecture & Patterns](#architecture--patterns)
+- [Architecture & Patterns](#architecture-patterns)
 - [Networking](#networking)
 - [Data Persistence](#data-persistence)
 - [Dependency Management](#dependency-management)
 - [Testing](#testing)
-- [CI/CD & Distribution](#cicd--distribution)
-- [Performance & Debugging](#performance--debugging)
+- [CI/CD & Distribution](#cicd-distribution)
+- [Performance & Debugging](#performance-debugging)
 - [Security](#security)
-- [Learning & Resources](#learning--resources)
+- [Learning & Resources](#learning-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of tools, frameworks, libraries, and resources for Android development — covering Kotlin, Jetpack, architecture, testing, performance, and deployment.
 
 ## Languages & Core Tools
 
@@ -134,7 +134,7 @@ Educational resources and references for Android developers.
 - [Awesome iOS Development](https://github.com/awelist/awesome-ios-development) — Tools and resources for iOS development.
 - [Awesome Kotlin](https://github.com/awelist/awesome-kotlin) — Resources for Kotlin programming.
 - [Awesome DevOps](https://github.com/awelist/awesome-devops) — DevOps tools and practices.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
